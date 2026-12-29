@@ -1,0 +1,40 @@
+{
+    "extends": [
+        "airbnb",
+        "prettier",
+        "eslint:recommended",
+        "plugin:@typescript-eslint/recommended",
+        "plugin:sonarjs/recommended",
+        "plugin:react/recommended",
+        "plugin:import/typescript"
+    ],
+    "parser": "@babel/eslint-parser",
+    "parserOptions": {
+        "ecmaVersion": 2022,
+        "sourceType": "module",
+        "requireConfigFile": false
+    },
+    "env": {
+        "node": true,
+        "es2021": true
+    },
+    "rules": {
+        "arrow-body-style": ["error", "always"],
+        "curly": ["error", "all"],
+        "consistent-return": 0,
+        "no-console": 0,
+        "indent": 0,
+        "linebreak-style": 0,
+        "no-underscore-dangle": "off",
+        "import/extensions": [
+            "error",
+            "ignorePackages",
+            {
+                "js": "always",
+                "jsx": "always",
+                "mjs": "always"
+            }
+        ]
+    },
+    "plugins": ["prettier"]
+}

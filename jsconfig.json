@@ -1,0 +1,57 @@
+{
+    "compilerOptions": {
+        "target": "ES2017",
+        "lib": ["DOM", "ES2021"],
+        "jsx": "react-jsx",
+        "module": "nodenext",
+        "esModuleInterop": true,
+        "forceConsistentCasingInFileNames": true,
+        "strict": true,
+        "noImplicitAny": false,
+        "strictNullChecks": true,
+        "strictFunctionTypes": true,
+        "strictBindCallApply": true,
+        "strictPropertyInitialization": true,
+        "noImplicitThis": true,
+        "alwaysStrict": true,
+        "noImplicitReturns": true,
+        "noFallthroughCasesInSwitch": true,
+        "allowJs": true,
+        "allowSyntheticDefaultImports": true,
+        "moduleResolution": "nodenext",
+        "resolveJsonModule": true,
+        "outDir": "build",
+        "baseUrl": ".",
+        "paths": {
+            "#config/*": ["./src/config/*"],
+            "#routes/*": ["./src/routes/*"],
+            "#controllers/*": ["./src/controllers/*"],
+            "#services/*": ["./src/services/*"],
+            "#models/*": ["./src/models/*"],
+            "#dao/*": ["./src/dao/*"],
+            "#validators/*": ["./src/validators/*"],
+            "#helpers/*": ["./src/helpers/*"],
+            "#middlewares/*": ["./src/middlewares/*"],
+            "#utils/*": ["./src/utils/*"]
+        },
+        "plugins": [
+            {
+                "name": "typescript-styled-plugin"
+            }
+        ]
+    },
+    "exclude": [
+        "**/node_modules/*",
+        ".npm",
+        ".npm-tmp",
+        ".git",
+        "node_modules",
+        "build"
+    ],
+    "include": [
+        "./src/**/*.d.ts",
+        "./src/**/*.ts",
+        "./src/**/*.tsx",
+        "./src/**/*.js"
+    ]
+}
